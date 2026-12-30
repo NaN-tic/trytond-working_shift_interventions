@@ -285,3 +285,7 @@ msgstr "Torn de treball"
 msgctxt "view:working_shift:"
 msgid "Working Shifts"
 msgstr "Torns de treball"
+
+msgctxt "model:working_shift.intervention,string:"
+msgid "Working Shift Intervention"
+msgstr "Intervenció"
